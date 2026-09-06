@@ -19,8 +19,8 @@ I actively practice algorithmic problem solving and data structures to build eff
 🔹 **Interests:** Graph algorithms, dynamic programming, and systems design  
 
 <p align="left">
-  <a href="https://codeforces.com/profile/ManthanSiroya" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-ManthanSiroya-blue?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  <a href="https://codeforces.com/profile/Manthan_Siroya" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-Manthan_Siroya-blue?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
 </p>
 
@@ -28,22 +28,22 @@ I actively practice algorithmic problem solving and data structures to build eff
 
 ## 🚀 Featured Projects & Hackathons
 
-- 🛡️ **BlackSwan** — Real-time supply chain decision intelligence and risk mitigation platform engineered for the ET Hackathon.
-- 🏛️ **CampusDesk** — Full-stack student utility and service web ecosystem built and showcased at Hackhazards'26.
+- 🛡️ **BlackSwan** — Real-time supply chain decision intelligence and risk mitigation platform engineered for the ET AI Hackathon.
+- 🏛️ **SorviegnCivic-Mobile** — Civic tech platform bridging citizen reporting via voice notes/multimedia with municipal repair orchestration using AI NLP and Neo4j graph clustering and showcased at Hackhazards'26.
 - 🎨 **3D Interactive Portfolio** — Personal portfolio featuring custom WebGL shaders, Three.js mesh animations, and GSAP transitions.
-- 🤝 **Smart Resource Allocation** — Skill-matching engine and GIS coordination dashboard designed for volunteer deployment.
+- 🤝 **ImpactHub** — A comprehensive React dashboard built for NGO coordination and disaster response. Also my first open source project.
 
 ---
 
 ## 🌐 Connect With Me:
 <p align="left">
-  <a href="https://linkedin.com/in/ManthanSiroya" target="_blank">
+  <a href="https://www.linkedin.com/in/manthan-siroya-7b084337b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/ManthanSiroya" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:manthansiroya@gmail.com" target="_blank">
+  <a href="mailto:manthansiroya31121@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -73,12 +73,13 @@ I actively practice algorithmic problem solving and data structures to build eff
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ---
 
 # 📊 GitHub Stats:
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=ManthanSiroya&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="Manthan's GitHub Stats" /><br/>
+  <img src="https://github-readme-stats.shion.dev/api?username=ManthanSiroya&theme=radical&hide_border=false&include_all_commits=true&count_private=true" alt="Manthan Siroya's GitHub Stats" /><br/>
   <img src="https://streak-stats.demolab.com/?user=ManthanSiroya&theme=radical&hide_border=false" alt="GitHub Streak" /><br/>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ManthanSiroya&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 </p>
