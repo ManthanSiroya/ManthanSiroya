@@ -133,7 +133,7 @@
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManthanSiroya&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/ManthanSiroya/ManthanSiroya/output/github-snake-dark.svg" width="95%" alt="Contribution Snake" />
 </p>
 
 </div>
