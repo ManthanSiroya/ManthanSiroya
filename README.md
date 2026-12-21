@@ -5,7 +5,7 @@
 
 <!-- Animated Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FE428E&center=true&vCenter=true&width=680&lines=Sophomore+in+CSE+%40+LNMIIT+%F0%9F%8E%93;React%2C+Node.js+%26+Interactive+3D+Web+(Three.js+%2F+WebGL);Competitive+Programmer+with+C%2B%2B+%26+STL+%E2%9A%A1;Open+Source+Contributor+%40+SSOC+%F0%9F%8C%90" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=FE428E&center=true&vCenter=true&width=680&lines=Sophomore+in+CSE+%40+LNMIIT+%F0%9F%8E%93;React%2C+Node.js+%26+Interactive+3D+Web+(Three.js+%2F+WebGL);Competitive+Programmer+with+C%2B%2B+%26+Codeforces+Rating+(1235)+%E2%9A%A1;Open+Source+Contributor+%40+SSOC+%F0%9F%8C%90" alt="Typing SVG" />
 </a>
 
 <p align="center">
